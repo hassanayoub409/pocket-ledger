@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+/Packages
+
+# Xcode (when the package is opened in Xcode)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+
+# Build output from scripts/build-app.sh
+dist/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local ledger data used during development (POCKET_LEDGER_DATA_DIR)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pocketledger
